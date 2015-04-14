@@ -8,7 +8,7 @@ Security is a high priority for **GraphExec**. All base node classes that are pr
 
 ## [Providers](wiki/Providers)
 
-Without data and behavior, execution is fruitless. **GraphExec** providers come in flavors of Data, Behavior, and Composite. Data providers support the retrieval of data necessary for Node execution. Behavior providers are responsible for providing key functionality to the Node. Composite providers combine data and behavior capabilities. [Read more](wiki/Providers)
+Without data and behavior, execution is fruitless. **GraphExec** providers come in flavors of data, behavior, and composite. Data providers support the retrieval of data necessary for node execution. Behavior providers are responsible for providing key functionality to the node. Composite providers combine data and behavior capabilities. [Read more](wiki/Providers)
 
 ## [Nodes](wiki/Nodes)
 
