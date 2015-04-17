@@ -1,6 +1,6 @@
 ## GraphExec Overview
 
-**GraphExec** is a simple .NET library providing a graph-like structure around execution. Through the use of security-enabled linked nodes and providers, **GraphExec** offers developers full, explicit and flexible control over execution.
+**GraphExec** is a Portable .NET library providing a graph-like structure around execution. Through the use of security-enabled linked nodes and providers, **GraphExec** offers developers full, explicit and flexible control over execution.
 
 ## [Security](wiki/Security)
 
